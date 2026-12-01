@@ -1,0 +1,1 @@
+# le_principe_Ouvert-ferm-_et_Inversion_des_dependances
